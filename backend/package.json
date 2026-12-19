@@ -18,5 +18,8 @@
   },
   "devDependencies": {
     "nodemon": "^1.18.11"
+  },
+  "resolutions": {
+    "fsevents": "1.2.13"
   }
 }
